@@ -15,9 +15,16 @@
         </v-row>
 
         <v-row class="mt-13" justify="center">
-          <v-col v-for="blog in blogs" :key="blog.title" cols="12" md="6" lg="4">
-            <v-card class="blog-card overflow-hidden mb-15">
-              <div class="position-relative mb-15">
+          <v-col
+            v-for="blog in blogs"
+            :key="blog.title"
+            cols="12"
+            md="6"
+            lg="4"
+            class="mb-15"
+          >
+            <v-card class="blog-card overflow-hidden">
+              <div class="position-relative">
                 <NuxtLink :to="blog.page">
                   <v-img :src="blog.src" alt="blog" class="blog-img" cover />
                 </NuxtLink>
@@ -25,17 +32,21 @@
                   {{ blog.date[0] }} <span>{{ blog.date[1] }}</span>
                 </div>
               </div>
-              <div>
+              <div class="blog-card-body">
                 <NuxtLink
                   :to="blog.page"
                   class="blog-title text-decoration-none font-weight-medium font-18"
                 >
                   {{ blog.title }}
                 </NuxtLink>
-                <p class="mt-10 mb-10">
+                <p class="blog-desc">
                   {{ blog.desc }}
                 </p>
-                <v-btn :to="blog.page" variant="text" class="text-themecolor">
+                <v-btn
+                  :to="blog.page"
+                  variant="text"
+                  class="text-themecolor blog-read"
+                >
                   Read <i class="mdi mdi-arrow-right"></i>
                 </v-btn>
               </div>
@@ -59,5 +70,40 @@ export default {
 <style lang="scss">
 .blog-img {
   height: 250px;
+}
+
+.v-card.blog-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  .blog-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 24px;
+  }
+
+  .blog-title {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .blog-desc {
+    margin-bottom: 20px;
+  }
+
+  .blog-read {
+    margin-top: auto;
+    align-self: flex-start;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 599px) {
+  .v-card.blog-card .blog-card-body {
+    padding: 20px;
+  }
 }
 </style>
