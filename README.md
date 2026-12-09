@@ -21,10 +21,11 @@ npm run preview    # serve the generated site locally
 Publishing to the live site (`gh-pages` branch, custom domain via `public/CNAME`):
 
 ```bash
+git add -A && git commit -m "..."   # push-dir refuses to run on a dirty tree
 npm run generate && npm run deploy
 ```
 
-A GitHub Action that deploys on push is planned; until then use the two commands above.
+`public/.nojekyll` must stay in the repo — GitHub Pages runs Jekyll, which hides the `_nuxt` folder without it, and the site loads unstyled. A GitHub Action that deploys on push is planned; until then use the commands above.
 
 ## Where content lives
 
