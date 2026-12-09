@@ -19,7 +19,7 @@
               problem, or add more dimension to your user persona.
             </p>
           </v-row>
-          <v-row>
+          <v-row class="pt-16">
             <v-card class="process-card" flat>
               <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
