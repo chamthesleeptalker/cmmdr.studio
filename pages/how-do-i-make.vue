@@ -20,8 +20,8 @@
             </p>
           </v-row>
           <v-row>
-            <v-card class="pa-5" flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/1.png'"></v-img>
                 </v-avatar>
@@ -29,7 +29,7 @@
                   <v-card-title class="text-h5">
                     Empathize
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       This step is what makes coming up with a human-centered solution possible. Here you will gather
                       artefacts about your users of your product or the intended audience for your output. Artefacts can
@@ -46,8 +46,8 @@
                 </div>
               </div>
             </v-card>
-            <v-card class="pa-5" flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/2.png'"></v-img>
                 </v-avatar>
@@ -55,7 +55,7 @@
                   <v-card-title class="text-h5">
                     Define
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       The empathize stage should give us the user persona that we will work with in defining the core problem that we will design a solution for. This will come largely from the list of pain points that we have uncovered during the empathize stage. Through techniques such as dot voting, 5-whys, why-how laddering, and so on.
                     </p>
@@ -63,8 +63,8 @@
                 </div>
               </div>
             </v-card>
-            <v-card class="pa-5" flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/3.png'"></v-img>
                 </v-avatar>
@@ -72,7 +72,7 @@
                   <v-card-title class="text-h5">
                     Ideate
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       A solution needs to be useful, usable, and desirable. In this step is where we think about numerous solutions to the core problem you have identified in the Define stage. In my experience, anything goes! You will get quirky and really out-there ideas. Some, albeit being impossible to execute, helps to get more ideas to the table. I really enjoy this part of the design thinking process where you can make full use of experiences and knowledge by shaping it with your imagination and creativity.
 Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge to converge analogous or related ideas to few key ideas, evaluate feasibility and viability of the remaining selections, and prioritize according to available resources.
@@ -81,8 +81,8 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
                 </div>
               </div>
             </v-card>
-            <v-card class="pa-5" flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/4.png'"></v-img>
                 </v-avatar>
@@ -90,7 +90,7 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
                   <v-card-title class="text-h5">
                     Prototype
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Time to get our hands dirty (can be figuratively or literally if the solution is somehow related to agriculture)! Prototypes can take various shapes and form. I like to view prototypes as our primary tool to validate your assumptions about how to the solution you came up with in the previous stage. It’s a bundle of assumptions about how the problem can be solved. Assumptions about a solution to solve the core problem defined through persona created in the two previous stages.
                     </p>
@@ -101,8 +101,8 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
                 </div>
               </div>
             </v-card>
-            <v-card class="pa-5" flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/5.png'"></v-img>
                 </v-avatar>
@@ -110,7 +110,7 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
                   <v-card-title class="text-h5">
                     Test
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       This time we will put our prototype to work. In my work I employ, at least 3 levels of tests before testing with actual users as often reaching users will incur some cost. First level is  test it with a a few from my team or colleagues within the project. Get their thoughts and get things fixed based on their feedback. Test it to 2 more groups within your company/network (if the data is not sensitive or the project is open sourced) then go to your users 😊 By this time, your prototype may look a bit or a lot different from when you started. Learn from your users and go back to the assumptions that you made in the prototype stage and check if they are validated or if they rejected. 
                     </p>
@@ -146,8 +146,8 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <h3>
               My 5-step Guide to an Impactful Viz & Story
             </h3>
-            <v-card flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/10.png'"></v-img>
                 </v-avatar>
@@ -155,7 +155,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                   <v-card-title class="text-h5">
                     Establish the data story’s purpose
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Who is the story for? When will it be published? What’s the purpose of the story? Is it to inform? Is it to present an argument? The purpose of the story defines the needed data/evidence, tone of storytelling, and overall aesthetic.
                     </p>
@@ -163,8 +163,8 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                 </div>
               </div>
             </v-card>
-            <v-card flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/11.png'"></v-img>
                 </v-avatar>
@@ -172,7 +172,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                   <v-card-title class="text-h5">
                     Gather data, validate data sources & methodologies
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Often, you may have a dataset to work with already. If that’s not the case, Check out this list of possible data sources. Study your dataset and the methodology employed to create it. Take note of assumptions and notes about the datasets.
                     </p>
@@ -180,8 +180,8 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                 </div>
               </div>
             </v-card>
-            <v-card flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/12.png'"></v-img>
                 </v-avatar>
@@ -189,7 +189,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                   <v-card-title class="text-h5">
                     Explore your datasets & do adjacent research
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Choose a data exploration tool and explore the data. It can be your favorite spreadsheet software and create a couple of charts/graphs/maps. Be on the watch for patterns, outliers, missing data and so on. Create an informed perspective by reading articles and papers, watching videos, and so on.
                     </p>
@@ -197,8 +197,8 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                 </div>
               </div>
             </v-card>
-            <v-card flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/13.png'"></v-img>
                 </v-avatar>
@@ -206,7 +206,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                   <v-card-title class="text-h5">
                     Structure your story around data & its purpose
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Outline your data story. At the minimum, it needs to have an INTRO, ARGUMENT/BODY, and a RESOLUTION. In between, there should be a transition element to ensure that the flow of thoughts is smooth. Every element in your data story should contribute to its purpose. This should help your story be focused and concise.
                     </p>
@@ -214,8 +214,8 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                 </div>
               </div>
             </v-card>
-            <v-card flat>
-              <div class="d-flex flex-no-wrap justify-space-between">
+            <v-card class="process-card" flat>
+              <div class="d-flex flex-no-wrap">
                 <v-avatar class="ma-5" size="125" rounded="0">
                   <v-img :src="'/images/how-do-i-make/14.png'"></v-img>
                 </v-avatar>
@@ -223,7 +223,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
                   <v-card-title class="text-h5">
                     Put it all together, test & iterate.
                   </v-card-title>
-                  <v-card-subtitle class="pt-5">
+                  <v-card-subtitle>
                     <p>
                       Put your story together. Support text with visuals. It can be a visualization or an image. Make it interactive. I believe that data stories are more effective if the story is uncovered by the readers/users themselves.
                     </p>
@@ -259,10 +259,72 @@ export default {
   },
 };
 </script>
-<style lang="scss" scoped>.about-me-img {
+<style lang="scss" scoped>
+.about-me-img {
   max-width: 70%;
 }
 
 .p-full-line {
   width: 100%;
-}</style>
+}
+
+.process-card {
+  padding: 28px !important;
+  margin-bottom: 20px;
+
+  .d-flex {
+    gap: 28px;
+    align-items: flex-start;
+
+    > div:last-child {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+  }
+
+  :deep(.v-avatar) {
+    flex: 0 0 125px;
+    width: 125px;
+    height: 125px;
+    margin: 0 !important;
+  }
+
+  :deep(.v-card-title) {
+    padding: 0;
+    margin-bottom: 10px;
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  :deep(.v-card-subtitle) {
+    padding: 0;
+    white-space: normal;
+    opacity: 1;
+    line-height: 1.5;
+  }
+
+  :deep(.v-card-subtitle p) {
+    margin-bottom: 12px;
+  }
+
+  :deep(.v-card-subtitle p:last-child) {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 599px) {
+  .process-card {
+    padding: 20px !important;
+
+    .d-flex {
+      gap: 16px;
+    }
+
+    :deep(.v-avatar) {
+      flex: 0 0 72px;
+      width: 72px !important;
+      height: 72px !important;
+    }
+  }
+}
+</style>
