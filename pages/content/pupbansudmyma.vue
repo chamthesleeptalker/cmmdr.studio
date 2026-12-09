@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -145,9 +144,9 @@
           P.S. Thank you PUP-Bansud and MRSHS Ausome Mappers for the pictures!
         </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
           
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -159,28 +158,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "PupBansud",
+  setup() {
+    useHead({
+      title: "Making the Maps Ausome with future educators and innovators from PUP-Bansud",
+      meta: [{ name: "description", content: "Introducing OpenStreetMap and raising awareness about autism to 100 PUP-Bansud senior university students." }],
+    });
+  },
   data() {
-    return {
-        title:"Making the Maps Ausome with future educators and innovators from PUP-Bansud",
-        date:"July 2023"
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Making the Maps Ausome with future educators and innovators from PUP-Bansud" };
   },
 };
 </script>

@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -87,8 +86,8 @@
           />
         </v-row>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
-        <!-- </horizontal-scroll> -->
+        <!--  -->
+        <!--  -->
 
         <!--social -->
 
@@ -100,28 +99,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "MapaTalksV1",
+  setup() {
+    useHead({
+      title: "Making the Maps Ausome at DLSU-Taft",
+      meta: [{ name: "description", content: "Ausome Maps goes to La Salle: the first MapaTalks event to discuss ongoing mapping activities with the community." }],
+    });
+  },
   data() {
-    return {
-        title:"Making the Maps Ausome at DLSU-Taft",
-        date:"May 2023"
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Making the Maps Ausome at DLSU-Taft" };
   },
 };
 </script>

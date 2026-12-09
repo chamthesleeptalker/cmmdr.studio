@@ -1,6 +1,5 @@
 <template>
   <div>
-      <Header1 />
       <v-container>
           <v-row class="portfolio-row mb-20 pt-20">
             
@@ -15,7 +14,7 @@
 
             <h2 class="text-h2" style="margin-top:20px;margin-bottom:10px;">Decoding the design</h2>
             <img
-                src="@/assets/images/work/toallthewomenoftheworld/visual_alphabet.jpg"
+                src="/images/work/toallthewomenoftheworld/visual_alphabet.jpg"
                 class="img-fluid about-me-img"
                 alt="about-me"
             />
@@ -44,24 +43,29 @@
 </template>
 
 <script>
-import { mapGetters } from "vuex";
 export default {
   name: "ToAllTheWomenOfTheWorld",
+  setup() {
+    useHead({
+      title: "To all the Women of the World: A Data Portrait Project",
+      meta: [
+        {
+          name: "description",
+          content: "A data portrait project for GeoLadiesPH in celebration of International Women's Day 2022.",
+        },
+      ],
+    });
+  },
   data() {
     return {
-        title:"To all the Women of the World: A Data Portrait Project",
-        desc:"<p>Awesome women shared their thoughts about #iwd2022, gender bias, and empowering each other.<br>#BreakTheBias, the official hashtag for this year's International Women's Month, is a call for everyone to join hands and work together to shape a world that is safe, inclusive, and free from biases and discrimination. </p>",
-        page:""
+      title: "To all the Women of the World: A Data Portrait Project",
+      desc: "<p>Awesome women shared their thoughts about #iwd2022, gender bias, and empowering each other.<br>#BreakTheBias, the official hashtag for this year's International Women's Month, is a call for everyone to join hands and work together to shape a world that is safe, inclusive, and free from biases and discrimination. </p>",
     };
   },
-  methods:{
-      buildImagePath: function(i){
-          return require('@/assets/images/work/toallthewomenoftheworld/dataPortrait_'+(i-1)+'_processed.jpg');
-      }
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
+  methods: {
+    buildImagePath(i) {
+      return `/images/work/toallthewomenoftheworld/dataPortrait_${i - 1}_processed.jpg`;
+    },
   },
 };
 </script>

@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -24,68 +23,68 @@
             data #visualizations
           </p>
         </v-container>
-        <horizontal-scroll style="height: 60%">
+        
           <img
-            src="@/assets/images/work/crowd2maptanzania/p1.png"
+            src="/images/work/crowd2maptanzania/p1.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p2.png"
+            src="/images/work/crowd2maptanzania/p2.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p3.png"
+            src="/images/work/crowd2maptanzania/p3.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p4.png"
+            src="/images/work/crowd2maptanzania/p4.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p5.png"
+            src="/images/work/crowd2maptanzania/p5.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p6.png"
+            src="/images/work/crowd2maptanzania/p6.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p7.png"
+            src="/images/work/crowd2maptanzania/p7.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p8.png"
+            src="/images/work/crowd2maptanzania/p8.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p9.png"
+            src="/images/work/crowd2maptanzania/p9.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="@/assets/images/work/crowd2maptanzania/p10.png"
+            src="/images/work/crowd2maptanzania/p10.png"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
-        </horizontal-scroll>
+        
 
         <!--social -->
 
@@ -117,7 +116,7 @@
           </p>
         </v-container>
         <img
-          src="@/assets/images/work/crowd2maptanzania/full.png"
+          src="/images/work/crowd2maptanzania/full.png"
           class="img-fluid about-me-img"
           alt=""
         />
@@ -127,29 +126,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "Crowd2mapTanzania",
-  data() {
-    return {
+  setup() {
+    useHead({
       title: "Crowd2Map Tanzania",
-      desc: "",
-      page: "",
-    };
+      meta: [{ name: "description", content: "A contribution to Viz for Social Good's call to visualize the milestones of Crowd2Map Tanzania as they celebrate their 5th year." }],
+    });
   },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+  data() {
+    return { title: "Crowd2Map Tanzania" };
   },
 };
 </script>

@@ -2,67 +2,46 @@
   <div>
     <div class="feature3-component mini-spacer">
       <v-container class="position-relative">
-        <!-- -----------------------------------------------
-            Start Feature 3 Text
-        ----------------------------------------------- -->
         <v-row>
           <v-col cols="12" lg="10">
-            <v-img
-              :src="feature.img"
-              alt="feature"
-              class="rounded"
-            />
+            <v-img :src="feature.img" alt="feature" class="rounded" />
           </v-col>
           <v-col cols="12" md="7" lg="5" class="feature3-card">
             <v-card class="card-shadow">
               <v-card-text>
                 <div class="pa-10 text-center">
-                  <v-chip small color="info" text-color="white">
-                  {{feature.chip1}}
-                  </v-chip>
-                  <v-chip small color="success" text-color="white">
-                    {{feature.chip2}}
-                  </v-chip>
+                  <v-chip size="small" color="info">{{ feature.chip1 }}</v-chip>
+                  <v-chip size="small" color="success">{{ feature.chip2 }}</v-chip>
                   <h3 class="feature3-title font-weight-medium">
-                    {{feature.title}}
+                    {{ feature.title }}
                   </h3>
                   <p>
-                    {{feature.shortDesc}}
+                    {{ feature.shortDesc }}
                   </p>
-                  <!-- <n-link class="nav-link" style="text-decoration:none;color:white;" nuxt to="/to-all-the-women-of-the-world"></n-link> -->
                   <v-btn
                     color="error"
                     class="btn-custom-lg linking mt-10 btn-arrow"
-                    nuxt
-                    large
+                    size="large"
                     :to="feature.to"
-                    elevation="0"
                   >
-                   <span>Explore this project</span> <i class="mdi mdi-arrow-right"></i> 
+                    <span>Explore this project</span>
+                    <i class="mdi mdi-arrow-right"></i>
                   </v-btn>
                 </div>
               </v-card-text>
             </v-card>
           </v-col>
         </v-row>
-
-        <!-- -----------------------------------------------
-            End Feature 3 Text
-        ----------------------------------------------- -->
       </v-container>
     </div>
   </div>
 </template>
+
 <script>
 export default {
   name: "Feature3",
-  props:{
+  props: {
     feature: Object,
-  },
-  data() {
-    return {};
-  },
-  methods: {
   },
 };
 </script>

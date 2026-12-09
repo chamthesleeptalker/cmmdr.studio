@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container class="mt-5">
       <v-row>
         <v-container>
@@ -24,7 +23,7 @@
             <v-card class="pa-5" flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/1.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/1.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -50,7 +49,7 @@
             <v-card class="pa-5" flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/2.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/2.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -67,7 +66,7 @@
             <v-card class="pa-5" flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/3.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/3.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -85,7 +84,7 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
             <v-card class="pa-5" flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/4.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/4.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -105,7 +104,7 @@ Here I employ a diverge-converge approach. Brainstorm a number of ideas, merge t
             <v-card class="pa-5" flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/5.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/5.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -150,7 +149,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <v-card flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/10.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/10.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -167,7 +166,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <v-card flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/11.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/11.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -184,7 +183,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <v-card flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/12.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/12.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -201,7 +200,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <v-card flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/13.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/13.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -218,7 +217,7 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
             <v-card flat>
               <div class="d-flex flex-no-wrap justify-space-between">
                 <v-avatar class="ma-5" size="125" rounded="0">
-                  <v-img :src="require('@/assets/images/how-do-i-make/14.png')"></v-img>
+                  <v-img :src="'/images/how-do-i-make/14.png'"></v-img>
                 </v-avatar>
                 <div>
                   <v-card-title class="text-h5">
@@ -244,44 +243,19 @@ To be honest, I’m not aware that there is a formal domain of study for how to 
 </template>
 
 <script>
-import { awards } from "@/data/resume";
-import { aboutWorkItems, aboutSummary, aboutEducation, aboutCategories, aboutPublication, aboutSpeaking } from "@/data/about";
 export default {
   name: "how-do-i-make",
-  data() {
-    return {
-      awards,
-      aboutWorkItems,
-      aboutSummary,
-      aboutEducation,
-      activeCategory: "dataViz",
-      aboutCategories,
-      aboutPublication,
-      aboutSpeaking,
-      toggle: null,
-      items: [
+  setup() {
+    useHead({
+      title: "My process",
+      meta: [
         {
-          title: 'Education',
-          value: "#education",
-        },
-        {
-          title: 'Publications',
-          value: "#publications",
-        },
-        {
-          title: 'Speaking Engagements',
-          value: "#speaking",
+          name: "description",
+          content:
+            "The design thinking framework and 5-step recipe Charmyne Mamador uses to craft data visualizations, stories and products.",
         },
       ],
-    };
-  },
-
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-  },
-  mounted() {
-    this.activeCategory = 'dataViz';
+    });
   },
 };
 </script>

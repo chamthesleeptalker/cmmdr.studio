@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <!-- -----------------------------------------------
             Start Coming Soon
@@ -21,8 +20,8 @@
               <portfolio-card :item="item"></portfolio-card>
             </v-col>
             <v-col cols="8" md="8" lg="8">
-              <h2 style="text-decoration:none;"><n-link class="nav-link" style="text-decoration:none;" nuxt
-                  :to="item.page">{{ item.title }}</n-link></h2>
+              <h2 style="text-decoration:none;"><NuxtLink class="nav-link" style="text-decoration:none;"
+                  :to="item.page">{{ item.title }}</NuxtLink></h2>
               <p><i>{{ item.date }}</i></p>
               <br>
               <h4>{{ item.desc }}</h4>
@@ -42,25 +41,28 @@
   </div>
 </template>
 <script>
-import { portfolio } from "@/data/portfolio";
+import { portfolio } from "~/data/portfolio";
 
 export default {
   name: "Work",
+  setup() {
+    useHead({
+      title: "Projects",
+      meta: [
+        {
+          name: "description",
+          content:
+            "Selected projects: data visualization, data stories, product development and geospatial solutions.",
+        },
+      ],
+    });
+  },
   data() {
     return {
       portfolio,
-      reveal: false,
-      projectTypes:['dataViz','product','gisDev'],
+      projectTypes: ["dataViz", "product", "gisDev"],
     };
   },
-  components: {
-    PortfolioCard: () => import("@/components/portfolio/PortfolioCard"),
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-  },
-  methods: {},
-  mounted() {
-  }
 };
 </script>
 <style lang="scss">

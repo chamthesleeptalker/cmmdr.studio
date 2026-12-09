@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -10,7 +9,7 @@
           <p>Project PhilSHORE identified the potential sites for tidal current energy in the Philippines using Geographic Information Systems (GIS).</p>
           <p>Tidal current energy is a form of energy that arises from the difference in water levels between landmasses. This energy is abundant in channels and straits, which are common in the Philippine archipelago. </p>
           <img
-            src="@/assets/images/portfolio/projects/PhilSHORE.png"
+            src="/images/portfolio/projects/PhilSHORE.png"
             class="img-fluid about-me-img"
             alt=""
           />
@@ -20,9 +19,9 @@
           <p>I joined this team right before graduating, as I had worked as a student assistant in the department for some project. My web development skills as a student assistant attracted their attention. This project also sparked my interest in energy, which motivated me to pursue further study on it.</p>
           <p>Part of my role is to be on top of stakeholder engagement, interface design, and development specialist, I had the chance to join some of our nationwide fieldworks that took me to different places. Being a geomatics engineer by education, I embraced these opportunities and even trained myself in swimming and open-water survival.</p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
       
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -34,29 +33,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "PhilSHORE",
+  setup() {
+    useHead({
+      title: "PhilSHORE",
+      meta: [{ name: "description", content: "The PhilSHORE project evaluated the Philippines' potential for tidal current energy and produced resource and suitability maps." }],
+    });
+  },
   data() {
-    return {
-        title:"PhilSHORE",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "PhilSHORE" };
   },
 };
 </script>

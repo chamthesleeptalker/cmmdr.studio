@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -124,9 +123,9 @@
 P.S. Thanks to the conference organizer for the great photos!
           </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
           
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -138,28 +137,16 @@ P.S. Thanks to the conference organizer for the great photos!
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "TherapEase",
+  setup() {
+    useHead({
+      title: "Continuing Ausome Maps’ Journey with TherapEase",
+      meta: [{ name: "description", content: "Furthering the Ausome Maps impact with a hybrid business venture, TherapEase." }],
+    });
+  },
   data() {
-    return {
-        title:"Continuing Ausome Maps’ Journey with TherapEase",
-        date:"September 2023"
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Continuing Ausome Maps’ Journey with TherapEase" };
   },
 };
 </script>

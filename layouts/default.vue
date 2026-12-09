@@ -1,34 +1,13 @@
 <template>
-  <v-app dark>
-    <!--v-if="$route.name!=='login'"-->
-    <Header />
+  <v-app>
+    <Header1 />
     <v-main>
-      <nuxt />
+      <slot />
     </v-main>
     <Footer />
   </v-app>
 </template>
 
-<script>
-export default {
-  head() {
-    return {
-      title: "cmmdr.studio",
-      meta: [
-        {
-          hid: "description",
-          name: "cmmdr.studio",
-          content: "cmmdr.studio"
-        }
-      ]
-    };
-  },
-  components: {
-    Header: () => import("@/layouts/sections/Header"),
-    Footer: () => import("@/layouts/sections/Footer")
-  },
-  methods: {}
-};
+<script setup>
+import Footer from "~/layouts/sections/Footer.vue";
 </script>
-
-<style></style>

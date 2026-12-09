@@ -1,11 +1,12 @@
-.app-header {
-  &.v-sheet {
-    background-color: transparent !important;
+.app-header.v-toolbar {
+  background-color: transparent !important;
+  height: 85px !important;
+  box-shadow: none !important;
+  .v-toolbar__content {
     height: 85px !important;
-    .v-toolbar__content {
-      height: 85px !important;
-    }
   }
+}
+.app-header {
   .navbar-nav {
     align-items: center;
   }

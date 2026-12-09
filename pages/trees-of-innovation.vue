@@ -1,6 +1,5 @@
 <template>
   <div>
-      <Header1 />
       <v-container>
           <v-row class="portfolio-row mb-20 pt-20">
             
@@ -20,77 +19,77 @@
             </h2> -->
                 <!-- <iframe width="600" height="600" src="https://www.youtube.com/embed/6UxfMcdxQ5c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
                 
-            <panZoom :options="{minZoom: 1, maxZoom: 3, bounds: true, boundsPadding: 0.1}">
+            
                 <img
-                src="@/assets/images/work/treesofinnovation/treesofinnovation_horizontal.png"
+                src="/images/work/treesofinnovation/treesofinnovation_horizontal.png"
                 class="img-fluid about-me-img"
                 style="margin-top:10px;margin-bottom:10px;width:100%;cursor:pointer;"
                 alt=""
             />
-            </panZoom> 
+             
 
- <horizontal-scroll style="height: 60%">
+ 
           <img
-            src="@/assets/images/work/treesofinnovation/p1.jpg"
+            src="/images/work/treesofinnovation/p1.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p2.jpg"
+            src="/images/work/treesofinnovation/p2.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p3.jpg"
+            src="/images/work/treesofinnovation/p3.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <!-- <img
-            src="@/assets/images/work/treesofinnovation/p4.jpg"
+            src="/images/work/treesofinnovation/p4.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           /> -->
           <img
-            src="@/assets/images/work/treesofinnovation/p5.jpg"
+            src="/images/work/treesofinnovation/p5.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p6.jpg"
+            src="/images/work/treesofinnovation/p6.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p7.jpg"
+            src="/images/work/treesofinnovation/p7.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
                  <img
-            src="@/assets/images/work/treesofinnovation/p8.jpg"
+            src="/images/work/treesofinnovation/p8.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p9.jpg"
+            src="/images/work/treesofinnovation/p9.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
           <img
-            src="@/assets/images/work/treesofinnovation/p10.jpg"
+            src="/images/work/treesofinnovation/p10.jpg"
             class="img-fluid about-me-img"
             style="height:600px;width:auto;"
             alt=""
           />
-        </horizontal-scroll>
+        
         
             
             <!--social -->
@@ -118,27 +117,16 @@
 </template>
 
 <script>
-import HorizontalScroll from 'vue-horizontal-scroll'
-import 'vue-horizontal-scroll/dist/vue-horizontal-scroll.css'
-
 export default {
   name: "TreesOfInnovation",
+  setup() {
+    useHead({
+      title: "Trees of Innovation",
+      meta: [{ name: "description", content: "A winning entry to 2020's World Statistics data visualization and data story-telling challenge, relating trees to GDP and full-time researcher hiring." }],
+    });
+  },
   data() {
-    return {
-        title:"Trees of Innovation",
-        desc:"",
-        page:""
-    };
-  },
-  methods:{
-      buildImagePath: function(i){
-          return require('@/assets/images/work/toallthewomenoftheworld/dataPortrait_'+(i-1)+'_processed.jpg');
-      }
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Trees of Innovation" };
   },
 };
 </script>

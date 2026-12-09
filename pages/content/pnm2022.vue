@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -178,9 +177,9 @@
           I would like to thank everyone, the organizing committee, volunteers, and sponsors, who made the back-to-back Pista ng Mapa and State of the Map Asia 2022 possible and for the travel support that helped me be able to participate on the event in-person.
         </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
 
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -192,28 +191,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "PNM2022",
+  setup() {
+    useHead({
+      title: "Making maps more Ausome at Pista ng Mapa 2022",
+      meta: [{ name: "description", content: "Ausome Maps debut at the Pista ng Mapa 2022 x State of the Map Asia Conference in Bicol." }],
+    });
+  },
   data() {
-    return {
-        title:"Making maps more Ausome at Pista ng Mapa 2022",
-        date:"November 2022",
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Making maps more Ausome at Pista ng Mapa 2022" };
   },
 };
 </script>

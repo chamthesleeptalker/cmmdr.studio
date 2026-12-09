@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -17,43 +16,43 @@
             Below you can find the characterization for Australia and the Pacific.
           </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Amphetamine_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Amphetamine_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Cannabis_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Cannabis_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Cocaine_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Cocaine_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Ecstasy_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Ecstasy_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Opiates_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Opiates_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Opioids_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Opioids_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
           <img
-            src="@/assets/images/work/drugpolicy/AuP-Prescription_Opioids_WDataOnly.jpg"
+            src="/images/work/drugpolicy/AuP-Prescription_Opioids_WDataOnly.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -65,29 +64,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "DrugPolicy",
+  setup() {
+    useHead({
+      title: "Drug Prevalence in Policies of the Western Pacific Region",
+      meta: [{ name: "description", content: "This visualization aims to convey the characteristics of the existing drug policies of countries in the Western Pacific Region." }],
+    });
+  },
   data() {
-    return {
-        title:"Drug Prevalence in Policies of the Western Pacific Region",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Drug Prevalence in Policies of the Western Pacific Region" };
   },
 };
 </script>

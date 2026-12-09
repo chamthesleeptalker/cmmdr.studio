@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -8,7 +7,7 @@
         <!-- <p v-html="desc"></p> -->
         <v-container style="width: 100%">
           <img
-            src="@/assets/images/portfolio/projects/dDist.png"
+            src="/images/portfolio/projects/dDist.png"
             class="img-fluid about-me-img"
             alt=""
           />
@@ -23,9 +22,9 @@
           </p>
           
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
     
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -37,29 +36,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "DiwataDistribution",
+  setup() {
+    useHead({
+      title: "Diwata-1 Satellite Image Distribution and Image Request Platform",
+      meta: [{ name: "description", content: "Images captured by the Diwata-1 microsatellite can be accessed through this platform, and new locations along the satellite path can be requested." }],
+    });
+  },
   data() {
-    return {
-        title:"Diwata-1 Distribution",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Diwata-1 Satellite Image Distribution and Image Request Platform" };
   },
 };
 </script>

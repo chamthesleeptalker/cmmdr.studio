@@ -67,16 +67,11 @@
 </template>
 
 <script>
+import SocialMedia from "~/layouts/sections/SocialMedia.vue";
+
 export default {
   name: "Footer",
-  data() {
-    return {
-      data: [],
-    };
-  },
-  components: {
-    SocialMedia: () => import("@/layouts/sections/SocialMedia")
-  },
+  components: { SocialMedia },
 };
 </script>
  

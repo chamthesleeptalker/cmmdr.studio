@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -8,7 +7,7 @@
         <!-- <p v-html="desc"></p> -->
         <v-container style="width: 100%">
           <img
-            src="@/assets/images/portfolio/projects/sra.png"
+            src="/images/portfolio/projects/sra.png"
             class="img-fluid about-me-img"
             alt=""
           />
@@ -22,9 +21,9 @@
             What made this project unique was that the specifications for the platform were not pre-determined. I had the freedom and responsibility to explore various user research methodologies and design tools to determine the highest impact features and development prioritization. I conducted interviews, surveys, focus groups, and usability tests with the farmers and other stakeholders to understand their needs, preferences, challenges, and expectations. I also used tools such as personas, user journeys, wireframes, prototypes, and mockups to design and test the platform’s functionality, usability, and aesthetics.
           </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
           
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -36,29 +35,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "SRAYESS",
+  setup() {
+    useHead({
+      title: "Yield Estimation System for Sugarcane (SRA YESS)",
+      meta: [{ name: "description", content: "The SRA-YESS WebGIS platform served as a dashboard to make data-driven decisions to predict and optimize farm output." }],
+    });
+  },
   data() {
-    return {
-        title:"SRA YESS",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Yield Estimation System for Sugarcane (SRA YESS)" };
   },
 };
 </script>

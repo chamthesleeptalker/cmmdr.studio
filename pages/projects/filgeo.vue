@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -15,7 +14,7 @@
           </p>
           <v-row class="ma-5">
             <img
-            src="@/assets/images/portfolio/projects/filgeo.png"
+            src="/images/portfolio/projects/filgeo.png"
             class="img-fluid about-me-img"
             alt=""
           />
@@ -27,9 +26,9 @@
             Working with Fil Geosolutions was my first experience in the private sector, as I had previously worked with universities and government agencies. It was a valuable opportunity for me to discover various applications and challenges for my webgis skills. It also helped me improve my communication skills and teamwork abilities.
           </p>
         </v-container>
-        <!-- <horizontal-scroll style="height: 60%"> -->
+        <!--  -->
           
-        <!-- </horizontal-scroll> -->
+        <!--  -->
 
         <!--social -->
 
@@ -41,29 +40,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "FilGeosolutions",
+  setup() {
+    useHead({
+      title: "Pasil B and C Hydroelectric Plant Project and the National Greening Program",
+      meta: [{ name: "description", content: "A visualization tool that enabled ground personnel to display relevant project datasets for the Pasil B and C hydroelectric plant project and the National Greening Program." }],
+    });
+  },
   data() {
-    return {
-        title:"Fil Geosolutions",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Pasil B and C Hydroelectric Plant Project and the National Greening Program" };
   },
 };
 </script>

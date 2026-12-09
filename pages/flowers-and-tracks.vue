@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container>
       <v-row class="portfolio-row mb-20 pt-20">
         <h1 class="text-h1" style="margin-bottom: 10px">{{ title }}</h1>
@@ -21,29 +20,16 @@
 </template>
 
 <script>
-import HorizontalScroll from "vue-horizontal-scroll";
-import "vue-horizontal-scroll/dist/vue-horizontal-scroll.css";
-
 export default {
   name: "FlowersTracks",
+  setup() {
+    useHead({
+      title: "Flowers and Tracks: A visual and cartographic exploration",
+      meta: [{ name: "description", content: "A visual comparison of historical typhoon tracks in the west Pacific region with cherry blossoms, and how they have changed with climate change." }],
+    });
+  },
   data() {
-    return {
-        title:"Flowers and Tracks: A visual and cartographic exploration",
-        desc:"",
-        page:""
-    };
-  },
-  methods: {
-    buildImagePath: function (i) {
-      return require("@/assets/images/work/toallthewomenoftheworld/dataPortrait_" +
-        (i - 1) +
-        "_processed.jpg");
-    },
-  },
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-    HorizontalScroll,
+    return { title: "Flowers and Tracks: A visual and cartographic exploration" };
   },
 };
 </script>

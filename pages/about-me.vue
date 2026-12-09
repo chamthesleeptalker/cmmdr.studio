@@ -1,6 +1,5 @@
 <template>
   <div>
-    <Header1 />
     <v-container class="mt-5">
       <v-row>
         <v-container>
@@ -12,13 +11,13 @@
           </v-row>
           <v-row>
             <v-col cols="4">
-              <v-img :src="require('@/assets/images/about-me/1.png')" height="100%"></v-img>
+              <v-img :src="'/images/about-me/1.png'" height="100%"></v-img>
             </v-col>
             <v-col cols="4">
-              <v-img :src="require('@/assets/images/about-me/2.png')" height="100%"></v-img>
+              <v-img :src="'/images/about-me/2.png'" height="100%"></v-img>
             </v-col>
             <v-col cols="4">
-              <v-img :src="require('@/assets/images/about-me/3.png')" height="100%"></v-img>
+              <v-img :src="'/images/about-me/3.png'" height="100%"></v-img>
             </v-col>
           </v-row>
           <v-row>
@@ -56,11 +55,13 @@
     </v-container>
     <br>
     <v-container>
-      <v-btn-toggle v-model="toggle" color="black" variant="text" class="mb-10">
-        <v-btn :active="activeCategory == 'dataViz'" @click="activeCategory = 'dataViz'"> Data Viz </v-btn>
-        <v-btn :active="activeCategory == 'product'" @click="activeCategory = 'product'"> Product </v-btn>
-        <v-btn :active="activeCategory == 'gisDev'" @click="activeCategory = 'gisDev'"> Geospatial Solutions </v-btn>
-      </v-btn-toggle>
+      <div class="mb-10 d-flex flex-wrap ga-2">
+        <v-btn v-for="category in categories" :key="category.key"
+          :variant="activeCategory == category.key ? 'flat' : 'text'" color="black"
+          @click="activeCategory = category.key">
+          {{ category.label }}
+        </v-btn>
+      </div>
       <br>
       <h1 class="mt-5">
         Cham, the <i>{{ aboutCategories[activeCategory]['role'] }}!</i>
@@ -125,44 +126,42 @@
 </template>
 
 <script>
-import { awards } from "@/data/resume";
-import { aboutWorkItems, aboutSummary, aboutEducation, aboutCategories, aboutPublication, aboutSpeaking } from "@/data/about";
+import {
+  aboutWorkItems,
+  aboutSummary,
+  aboutEducation,
+  aboutCategories,
+  aboutPublication,
+} from "~/data/about";
+
 export default {
   name: "about-me",
+  setup() {
+    useHead({
+      title: "About Me",
+      meta: [
+        {
+          name: "description",
+          content:
+            "Charmyne Mamador is a creative technologist, information designer and geospatial engineer working across data visualization, product and mapping communities.",
+        },
+      ],
+    });
+  },
   data() {
     return {
-      awards,
       aboutWorkItems,
       aboutSummary,
       aboutEducation,
-      activeCategory: "dataViz",
       aboutCategories,
       aboutPublication,
-      aboutSpeaking,
-      toggle: null,
-      items: [
-        {
-          title: 'Education',
-          value: "#education",
-        },
-        {
-          title: 'Publications',
-          value: "#publications",
-        },
-        {
-          title: 'Speaking Engagements',
-          value: "#speaking",
-        },
+      activeCategory: "dataViz",
+      categories: [
+        { key: "dataViz", label: "Data Viz" },
+        { key: "product", label: "Product" },
+        { key: "gisDev", label: "Geospatial Solutions" },
       ],
     };
-  },
-
-  components: {
-    Header1: () => import("@/components/header/Header1"),
-    Banner1: () => import("@/components/banner/Banner1"),
-  },
-  mounted() {
-    this.activeCategory = 'dataViz';
   },
 };
 </script>
