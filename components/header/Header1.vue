@@ -34,6 +34,9 @@
             <NuxtLink class="nav-link" to="/work"> Projects </NuxtLink>
           </li>
           <li class="nav-item">
+            <NuxtLink class="nav-link" to="/data-stories"> Data Stories </NuxtLink>
+          </li>
+          <li class="nav-item">
             <NuxtLink class="nav-link" to="/blog"> Blog </NuxtLink>
           </li>
         </ul>
