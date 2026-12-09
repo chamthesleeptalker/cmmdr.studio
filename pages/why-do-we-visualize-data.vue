@@ -35,7 +35,7 @@
           />
         
 
-        
+        <HorizontalScroll class="w-100">
           <img
             src="/images/work/whydowevisualizedata/slice1.jpg"
             class="img-fluid about-me-img"
@@ -71,6 +71,7 @@
             class="img-fluid about-me-img"
             alt=""
           />
+        </HorizontalScroll>
         
 
         <!--social -->

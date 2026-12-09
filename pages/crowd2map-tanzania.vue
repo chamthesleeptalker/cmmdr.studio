@@ -24,6 +24,7 @@
           </p>
         </v-container>
         
+        <HorizontalScroll class="w-100">
           <img
             src="/images/work/crowd2maptanzania/p1.jpg"
             class="img-fluid about-me-img"
@@ -84,6 +85,7 @@
             style="height: 600px; width: auto"
             alt=""
           />
+        </HorizontalScroll>
         
 
         <!--social -->
