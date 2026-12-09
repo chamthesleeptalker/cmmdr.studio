@@ -10,6 +10,16 @@
   .navbar-nav {
     align-items: center;
   }
+
+  .nav-toggle {
+    display: block;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-header .nav-toggle {
+    display: none !important;
+  }
 }
 .common-links {
   padding: 0px;
@@ -29,7 +39,7 @@
     display: inline-block;
   }
 }
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   .app-header {
     .navigation {
       display: none;
@@ -50,6 +60,9 @@
       }
     }
   }
+}
+
+@media (max-width: 767px) {
   .common-links {
     &.three-part li {
       width: 50%;

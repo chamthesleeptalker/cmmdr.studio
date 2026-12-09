@@ -20,12 +20,11 @@
           lg="4"
         >
           <portfolio-card v-if="!story.comingSoon" :item="story" />
-          <div v-else class="story-placeholder">
-            <div class="story-placeholder-tile bg-extra-light">
-              <i class="mdi mdi-chart-line" aria-hidden="true"></i>
-            </div>
-            <p class="story-placeholder-note">Data story in progress · 2026</p>
-          </div>
+          <placeholder-card
+            v-else
+            note="Data story in progress · 2026"
+            icon="mdi-chart-line"
+          />
         </v-col>
       </v-row>
     </v-container>
@@ -53,25 +52,3 @@ export default {
   },
 };
 </script>
-
-<style lang="scss" scoped>
-.story-placeholder-tile {
-  aspect-ratio: 4 / 3;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 4px;
-
-  i {
-    font-size: 56px;
-    color: #c4c8ce;
-  }
-}
-
-.story-placeholder-note {
-  margin-top: 12px;
-  margin-bottom: 0;
-  font-size: 14px;
-  color: #8d97ad;
-}
-</style>

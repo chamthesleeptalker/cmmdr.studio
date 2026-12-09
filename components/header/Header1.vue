@@ -2,7 +2,7 @@
   <v-app-bar class="app-header navbar-light header1" height="85" flat>
     <v-container class="py-0 fill-height">
       <v-app-bar-nav-icon
-        class="d-block d-md-none"
+        class="nav-toggle"
         @click="isActive = !isActive"
       />
 
@@ -31,10 +31,16 @@
             </v-menu>
           </li>
           <li class="nav-item">
-            <NuxtLink class="nav-link" to="/work"> Projects </NuxtLink>
+            <NuxtLink class="nav-link" to="/work"> Work </NuxtLink>
           </li>
           <li class="nav-item">
             <NuxtLink class="nav-link" to="/data-stories"> Data Stories </NuxtLink>
+          </li>
+          <li class="nav-item">
+            <NuxtLink class="nav-link" to="/datasets"> Datasets </NuxtLink>
+          </li>
+          <li class="nav-item">
+            <NuxtLink class="nav-link" to="/product"> Product </NuxtLink>
           </li>
           <li class="nav-item">
             <NuxtLink class="nav-link" to="/blog"> Blog </NuxtLink>
