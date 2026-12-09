@@ -47,7 +47,7 @@ export default {
   name: "Work",
   setup() {
     useHead({
-      title: "Projects",
+      title: "Work",
       meta: [
         {
           name: "description",
