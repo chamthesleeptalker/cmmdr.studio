@@ -13,7 +13,9 @@
                   Information Designer, Visualization Developer & Product Manager
                 </p>
               </h2>
-              <SocialMedia />
+              <h2 class="banner2-title font-weight-light">
+                <SocialMedia />
+              </h2>
             </div>
           </v-col>
           <v-col

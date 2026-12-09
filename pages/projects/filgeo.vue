@@ -14,7 +14,7 @@
           </p>
           <v-row class="ma-5">
             <img
-            src="/images/portfolio/projects/filgeo.png"
+            src="/images/portfolio/projects/filgeo.jpg"
             class="img-fluid about-me-img"
             alt=""
           />

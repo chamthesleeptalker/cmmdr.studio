@@ -9,6 +9,11 @@ body {
   overflow-x: hidden;
 }
 
+// Vuetify 2 tinted anchors with the theme primary; Vuetify 3 leaves them browser blue.
+.v-application a {
+  color: $primary;
+}
+
 h1,
 h2,
 h3,
@@ -150,6 +155,44 @@ h6 {
 
 .v-pagination {
   justify-content: flex-start;
+}
+
+// Vuetify 2 chip and button sizing.
+.v-application .v-chip.v-chip--size-small {
+  --v-chip-height: 22px;
+  height: 22px;
+  border-radius: 11px;
+  padding: 0 12px;
+}
+
+.v-application .btn-custom-lg {
+  --v-btn-height: 56px;
+  height: 56px;
+  min-width: 100px;
+}
+
+// The old site capped containers at Bootstrap-like widths that don't line up
+// with Vuetify 3's breakpoint-derived defaults, so they are set explicitly.
+.v-application .v-container:not(.v-container--fluid) {
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .v-application .v-container:not(.v-container--fluid) {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 960px) {
+  .v-application .v-container:not(.v-container--fluid) {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1900px) {
+  .v-application .v-container:not(.v-container--fluid) {
+    max-width: 1170px;
+  }
 }
 
 .position-relative {

@@ -3,7 +3,7 @@ export const portfolio = {
         title: "data visualization and storytelling",
         works: [
             {
-                src: '/images/portfolio/img7.png',
+                src: '/images/portfolio/img7.jpg',
                 title: "Flowers and Tracks: A visual and cartographic exploration",
                 desc: "This data story invokes the readers curiosity regarding historical typhoon data in the west pacific region and how it has changed over the years because of climate change.",
                 data: "RSMC Tokyo-Typhoon Center",
@@ -72,7 +72,7 @@ export const portfolio = {
                 page: "/projects/elasticdocs-iraya"
             },
             {
-                src:'/images/portfolio/projects/da.png',
+                src:'/images/portfolio/projects/da.jpg',
                 title: "Data Atelier",
                 desc: "Data Atelier aims to democratize data access and availability for search and further processing by empowering users to upcycle their organization's data investment.",
                 data: "Iraya Energies",
@@ -85,7 +85,7 @@ export const portfolio = {
         title: "Research & Digital Solutions",
         works: [
             {
-                src: '/images/portfolio/projects/PhilSHORE.png',
+                src: '/images/portfolio/projects/PhilSHORE.jpg',
                 title: "Philippine Sites for Harnessing Ocean Renewable Energy",
                 desc: "The PhilSHORE project evaluated the Philippine's potential for tidal current energy.",
                 data: "Training Center for Applied Geodesy and Photogrammetry",
@@ -93,7 +93,7 @@ export const portfolio = {
                 page: "/projects/philshore"
             },
             {
-                src: '/images/portfolio/projects/dTracker.png',
+                src: '/images/portfolio/projects/dTracker.jpg',
                 title: "Diwata-1 Satellite Tracker",
                 desc: "The Diwata-1 Tracker visualizes current satellite location and future path as a guide to be used for image capture missions.",
                 data: "PHL-Microsat (Philippine Microsatellite Project)",
@@ -101,7 +101,7 @@ export const portfolio = {
                 page: "/projects/diwata-tracker"
             },
             {
-                src: '/images/portfolio/projects/dDist.png',
+                src: '/images/portfolio/projects/dDist.jpg',
                 title: "Diwata-1 Satellite Image Distribution and Image Request Platform",
                 desc: "Images captured by the Diwata-1 Microsatellite can be accessed through this platform. Imagery for new locations along the satelitte path can be requested as well.",
                 data: "PHL-Microsat (Philippine Microsatellite Project)",
@@ -109,7 +109,7 @@ export const portfolio = {
                 page: "/projects/diwata-distribution"
             },
             {
-                src: '/images/portfolio/projects/sra.png',
+                src: '/images/portfolio/projects/sra.jpg',
                 title: "Yield Estimation System for Sugarcane Project",
                 desc: "The SRA-YESS WebGIS platform served as a dashboard to make data-driven decisions to predict and optimize farm output.",
                 data: "Sugar Regulatory Administrator",
@@ -117,7 +117,7 @@ export const portfolio = {
                 page: "/projects/sra-yess"
             },
             {
-                src: '/images/portfolio/projects/filgeo.png',
+                src: '/images/portfolio/projects/filgeo.jpg',
                 title: "Pasil B and C Hydroelectric Plant Project and the National Greening Program",
                 desc: "This project visualization tool enabled ground personnel to have a compact and portable way to display relevant project datasets.",
                 data: "Fil Geosolutions Inc.",

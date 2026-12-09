@@ -25,61 +25,61 @@
         </v-container>
         
           <img
-            src="/images/work/crowd2maptanzania/p1.png"
+            src="/images/work/crowd2maptanzania/p1.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p2.png"
+            src="/images/work/crowd2maptanzania/p2.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p3.png"
+            src="/images/work/crowd2maptanzania/p3.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p4.png"
+            src="/images/work/crowd2maptanzania/p4.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p5.png"
+            src="/images/work/crowd2maptanzania/p5.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p6.png"
+            src="/images/work/crowd2maptanzania/p6.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p7.png"
+            src="/images/work/crowd2maptanzania/p7.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p8.png"
+            src="/images/work/crowd2maptanzania/p8.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p9.png"
+            src="/images/work/crowd2maptanzania/p9.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
           />
           <img
-            src="/images/work/crowd2maptanzania/p10.png"
+            src="/images/work/crowd2maptanzania/p10.jpg"
             class="img-fluid about-me-img"
             style="height: 600px; width: auto"
             alt=""
@@ -116,7 +116,7 @@
           </p>
         </v-container>
         <img
-          src="/images/work/crowd2maptanzania/full.png"
+          src="/images/work/crowd2maptanzania/full.jpg"
           class="img-fluid about-me-img"
           alt=""
         />

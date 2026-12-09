@@ -4,6 +4,16 @@
   $heading-font-family: ("DM Sans", sans-serif),
   $border-radius-root: 8px,
   $spacer: 2px,
+  $grid-gutter: 30px,
+  $container-padding-x: 15px,
+  $grid-breakpoints: (
+    "xs": 0,
+    "sm": 600px,
+    "md": 960px,
+    "lg": 1264px,
+    "xl": 1904px,
+    "xxl": 2560px
+  ),
   $typography: (
     "h1": ("size": 2.25rem, "weight": 500, "line-height": 1.1, "letter-spacing": normal, "text-transform": none),
     "h2": ("size": 1.875rem, "weight": 500, "line-height": 1.2, "letter-spacing": normal, "text-transform": none),

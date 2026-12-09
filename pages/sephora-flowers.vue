@@ -28,7 +28,7 @@
 
             
                 <img
-                src="/images/work/sephoraflowers/Sephora_Flowers.png"
+                src="/images/work/sephoraflowers/Sephora_Flowers.jpg"
                 class="img-fluid about-me-img"
                 alt=""
             />

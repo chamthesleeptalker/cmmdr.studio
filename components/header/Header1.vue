@@ -1,5 +1,5 @@
 <template>
-  <v-app-bar class="app-header navbar-light header1" flat>
+  <v-app-bar class="app-header navbar-light header1" height="85" flat>
     <v-container class="py-0 fill-height">
       <v-app-bar-nav-icon
         class="d-block d-md-none"

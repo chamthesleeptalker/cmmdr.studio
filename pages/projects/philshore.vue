@@ -9,7 +9,7 @@
           <p>Project PhilSHORE identified the potential sites for tidal current energy in the Philippines using Geographic Information Systems (GIS).</p>
           <p>Tidal current energy is a form of energy that arises from the difference in water levels between landmasses. This energy is abundant in channels and straits, which are common in the Philippine archipelago. </p>
           <img
-            src="/images/portfolio/projects/PhilSHORE.png"
+            src="/images/portfolio/projects/PhilSHORE.jpg"
             class="img-fluid about-me-img"
             alt=""
           />

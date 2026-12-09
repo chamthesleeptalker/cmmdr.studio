@@ -40,7 +40,7 @@ export default {
         title: "Flowers and Tracks: A visual and cartographic exploration",
         shortDesc: `A visual comparison of typhoon tracks and with the beautiful sakura`,
         to: "/flowers-and-tracks",
-        img: "/images/features/3/feat-img.png",
+        img: "/images/features/3/feat-img.jpg",
       },
       featureProjects: {
         chip1: "Product",

@@ -18,7 +18,7 @@
         </v-container>
         <!--  -->
           <img
-          src="/images/portfolio/projects/da.png"
+          src="/images/portfolio/projects/da.jpg"
             class="img-fluid about-me-img"
             alt=""
           />

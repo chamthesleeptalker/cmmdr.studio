@@ -10,8 +10,8 @@
             <v-card class="card-shadow">
               <v-card-text>
                 <div class="pa-10 text-center">
-                  <v-chip size="small" color="info">{{ feature.chip1 }}</v-chip>
-                  <v-chip size="small" color="success">{{ feature.chip2 }}</v-chip>
+                  <v-chip size="small" color="info" variant="flat" class="text-white">{{ feature.chip1 }}</v-chip>
+                  <v-chip size="small" color="success" variant="flat" class="text-white">{{ feature.chip2 }}</v-chip>
                   <h3 class="feature3-title font-weight-medium">
                     {{ feature.title }}
                   </h3>

@@ -28,7 +28,7 @@
         <!-- <iframe width="600" height="600" src="https://www.youtube.com/embed/6UxfMcdxQ5c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
         
           <img
-            src="/images/work/whydowevisualizedata/horizontal.png"
+            src="/images/work/whydowevisualizedata/horizontal.jpg"
             class="img-fluid about-me-img"
             style="margin-top: 10px; margin-bottom: 10px; width: 100%"
             alt=""
@@ -37,7 +37,7 @@
 
         
           <img
-            src="/images/work/whydowevisualizedata/slice1.png"
+            src="/images/work/whydowevisualizedata/slice1.jpg"
             class="img-fluid about-me-img"
             alt=""
           />

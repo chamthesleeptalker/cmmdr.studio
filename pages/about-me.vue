@@ -11,13 +11,13 @@
           </v-row>
           <v-row>
             <v-col cols="4">
-              <v-img :src="'/images/about-me/1.png'" height="100%"></v-img>
+              <v-img :src="'/images/about-me/1.jpg'" height="100%"></v-img>
             </v-col>
             <v-col cols="4">
-              <v-img :src="'/images/about-me/2.png'" height="100%"></v-img>
+              <v-img :src="'/images/about-me/2.jpg'" height="100%"></v-img>
             </v-col>
             <v-col cols="4">
-              <v-img :src="'/images/about-me/3.png'" height="100%"></v-img>
+              <v-img :src="'/images/about-me/3.jpg'" height="100%"></v-img>
             </v-col>
           </v-row>
           <v-row>

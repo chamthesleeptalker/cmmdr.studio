@@ -18,7 +18,7 @@
         </v-container>
         <!--  -->
           <img
-            src="https://www.irayaenergies.com/wp-content/uploads/2022/02/brochure.png"
+            src="/images/features/3/elasticdocs.png"
             class="img-fluid about-me-img"
             alt=""
           />

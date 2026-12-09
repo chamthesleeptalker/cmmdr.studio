@@ -7,7 +7,7 @@
         <!-- <p v-html="desc"></p> -->
         <v-container style="width: 100%">
           <img
-            src="/images/portfolio/projects/dDist.png"
+            src="/images/portfolio/projects/dDist.jpg"
             class="img-fluid about-me-img"
             alt=""
           />

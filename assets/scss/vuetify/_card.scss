@@ -1,0 +1,19 @@
+// Card styling carried over from the Vuetify 2 template.
+
+.v-application .v-card:not(.v-card--variant-outlined) {
+  box-shadow: $shadow;
+}
+
+.card-shadow {
+  box-shadow: 0 0 30px rgb(115 128 157 / 10%) !important;
+}
+
+// Vuetify 2 cards used a 4px radius and body-1 text, not the 8px/body-2 defaults.
+.v-application .v-card {
+  border-radius: 4px;
+}
+
+.v-application .v-card-text {
+  font-size: 1rem;
+  line-height: 1.4;
+}

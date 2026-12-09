@@ -21,7 +21,7 @@
                 
             
                 <img
-                src="/images/work/treesofinnovation/treesofinnovation_horizontal.png"
+                src="/images/work/treesofinnovation/treesofinnovation_horizontal.jpg"
                 class="img-fluid about-me-img"
                 style="margin-top:10px;margin-bottom:10px;width:100%;cursor:pointer;"
                 alt=""

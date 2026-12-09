@@ -13,7 +13,7 @@
             I worked on two platforms for the PHL-Microsat project: the Satellite Tracker and the Image Request and Distribution. The Satellite Tracker was a web-based application that displayed the semi-realtime position and trajectory of Diwata-1. This was essential for ground operations and image capture activities, as it showed when and where Diwata-1 could communicate with the ground station and take images of specific areas.
           </p>
           <img
-            src="/images/portfolio/projects/dTracker.png"
+            src="/images/portfolio/projects/dTracker.jpg"
             class="img-fluid about-me-img"
             alt=""
           />
