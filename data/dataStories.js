@@ -23,7 +23,6 @@ export const dataStories = [
     date: "December 2026",
     page: "/filipino-moms-getting-older",
   },
-  { comingSoon: true },
 ];
 
 export default { dataStories };
