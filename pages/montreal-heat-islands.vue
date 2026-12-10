@@ -129,10 +129,21 @@
       <v-row class="portfolio-row mt-10 mb-10">
         <v-col cols="12">
           <p class="credit">
-            <strong>Data:</strong> Urban Heat Island Maps — Government and
-            Municipalities of Québec (2016–2023).<br />
-            <strong>Licence:</strong> Creative Commons 4.0 Attribution
-            (CC BY 4.0 — Québec).<br />
+            <strong>Data:</strong>
+            <a
+              href="https://open.canada.ca/data/en/dataset/dbdfbdba-0725-470d-a23e-da69dbedc4e6"
+              target="_blank"
+              rel="noopener"
+              >Urban Heat Island Maps</a
+            >
+            — Government and Municipalities of Québec (2016–2023).<br />
+            <strong>Licence:</strong>
+            <a
+              href="https://www.donneesquebec.ca/licence/"
+              target="_blank"
+              rel="noopener"
+              >Creative Commons 4.0 Attribution (CC BY 4.0 — Québec)</a
+            >.<br />
             <a
               href="https://www.linkedin.com/posts/charmynemamador_30daymapchallenge-dataviz-urbanheatisland-ugcPost-7397072548972285953-JW1E/"
               target="_blank"

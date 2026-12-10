@@ -23,6 +23,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/filipino-moms-getting-older",
   },
+  {
+    src: "/images/work/japan-nighttime/glow-cover.jpg",
+    title: "What does nighttime satellite data reveal about Japan?",
+    desc: "A decade of NASA Black Marble nighttime lights along Japan's Tokaido–Sanyo corridor shows densifying metropolitan hubs and a fading periphery.",
+    date: "December 2026",
+    page: "/japan-nighttime-lights",
+  },
 ];
 
 export default { dataStories };
