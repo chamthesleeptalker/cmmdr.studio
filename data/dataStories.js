@@ -9,7 +9,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/montreal-heat-islands",
   },
-  { comingSoon: true },
+  {
+    src: "/images/work/ev-charging/paris.jpg",
+    title: "What does the EV charging landscape look like?",
+    desc: "OpenStreetMap EV charging stations mapped across Paris, London, Brussels and Berlin show four very different paths to cleaner mobility.",
+    date: "December 2026",
+    page: "/ev-charging-landscape",
+  },
   { comingSoon: true },
 ];
 
