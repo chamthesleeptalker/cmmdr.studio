@@ -16,7 +16,7 @@ export default defineNuxtConfig({
         {
           name: "description",
           content:
-            "Charmyne Mamador — information designer, visualization developer and product manager.",
+            "Charmyne Mamador — energy engineer, data storyteller and product manager.",
         },
         { property: "og:site_name", content: "cmmdr.studio" },
         { property: "og:type", content: "website" },

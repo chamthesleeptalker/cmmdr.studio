@@ -21,7 +21,7 @@ export default {
         {
           name: "description",
           content:
-            "Charmyne Mamador — energy engineer, information designer, visualization developer and product manager. Data visualization, data stories, geospatial products and mapping communities.",
+            "Charmyne Mamador — energy engineer, data storyteller and product manager. Data visualization, data stories, geospatial products and mapping communities.",
         },
       ],
     });
