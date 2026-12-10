@@ -132,7 +132,15 @@
             <strong>Data:</strong> Urban Heat Island Maps — Government and
             Municipalities of Québec (2016–2023).<br />
             <strong>Licence:</strong> Creative Commons 4.0 Attribution
-            (CC BY 4.0 — Québec).
+            (CC BY 4.0 — Québec).<br />
+            <a
+              href="https://www.linkedin.com/posts/charmynemamador_30daymapchallenge-dataviz-urbanheatisland-ugcPost-7397072548972285953-JW1E/"
+              target="_blank"
+              rel="noopener"
+            >
+              Originally posted on LinkedIn
+              <i class="mdi mdi-open-in-new" aria-hidden="true"></i>
+            </a>
           </p>
         </v-col>
       </v-row>
