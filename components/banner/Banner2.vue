@@ -10,7 +10,8 @@
               </h2>
               <h2 class="banner2-subtitle font-weight-light">
                 <p class="font-weight-bold">
-                  Information Designer, Visualization Developer & Product Manager
+                  Energy Engineer, Information Designer, Visualization
+                  Developer & Product Manager
                 </p>
               </h2>
               <h2 class="banner2-title font-weight-light">
