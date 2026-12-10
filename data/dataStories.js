@@ -16,6 +16,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/ev-charging-landscape",
   },
+  {
+    src: "/images/work/filipino-moms/share.jpg",
+    title: "Filipino moms are getting older",
+    desc: "Births in the Philippines peaked in 2010. Since then younger moms have pulled back sharply, and moms 30 and older now account for 38% of births.",
+    date: "December 2026",
+    page: "/filipino-moms-getting-older",
+  },
   { comingSoon: true },
 ];
 
