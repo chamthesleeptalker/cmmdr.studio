@@ -37,6 +37,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/ten-minute-city",
   },
+  {
+    src: "/images/work/nyc-horns/union-turnpike.jpg",
+    title: "I mapped the sound that defines New York City",
+    desc: "Over 72,000 car horn complaints from NYC 311, mapped from 2020 to 2025, reveal where honking concentrates across Manhattan, Queens and Brooklyn.",
+    date: "December 2026",
+    page: "/nyc-horn-map",
+  },
 ];
 
 export default { dataStories };

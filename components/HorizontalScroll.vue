@@ -70,6 +70,7 @@ function scrollBy(offset) {
   .horizontal-scroll img {
     height: min(600px, 92vw) !important;
     width: auto !important;
+    max-width: none !important;
   }
 }
 </style>
