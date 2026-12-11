@@ -1,6 +1,7 @@
 <template>
   <div
-    class="flourish-embed flourish-chart"
+    class="flourish-embed"
+    :class="`flourish-${type}`"
     :data-src="`visualisation/${id}?988473`"
   >
     <noscript>
@@ -37,6 +38,7 @@ export default {
   name: "FlourishChart",
   props: {
     id: { type: String, required: true },
+    type: { type: String, default: "chart" },
   },
   mounted() {
     loadFlourish();

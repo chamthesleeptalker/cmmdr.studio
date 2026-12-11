@@ -44,6 +44,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/nyc-horn-map",
   },
+  {
+    src: "/images/work/age-of-consent/cover.jpg",
+    title: "What does the world agree on about the age of consent?",
+    desc: "A snapshot of unrestricted ages of consent around the world and across US states and territories — where 18 and 16 dominate.",
+    date: "December 2026",
+    page: "/age-of-consent",
+  },
 ];
 
 export default { dataStories };
