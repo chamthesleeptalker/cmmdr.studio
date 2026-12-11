@@ -25,13 +25,9 @@
             point that year, and so did births to moms aged 15–19 and 20–24.
             Since then, moms have been getting older.
           </p>
-          <figure class="chart">
-            <img
-              src="/images/work/filipino-moms/all-ages.jpg"
-              class="img-fluid"
-              alt="Estimated number of births each year in the Philippines by age of mother, 1950 to 2023. Births peak in 2010, then fall across all age groups."
-            />
-          </figure>
+          <div class="chart">
+            <flourish-chart id="31146145" />
+          </div>
         </v-col>
       </v-row>
 
@@ -43,13 +39,9 @@
             peak, and births to teen moms 42%. No other age group dropped as
             fast.
           </p>
-          <figure class="chart">
-            <img
-              src="/images/work/filipino-moms/young-moms.jpg"
-              class="img-fluid"
-              alt="Line chart of births to mothers aged 15 to 19 and 20 to 24 in the Philippines, 1950 to 2023, showing a 42% and 41% decline after 2010."
-            />
-          </figure>
+          <div class="chart">
+            <flourish-chart id="31145946" />
+          </div>
         </v-col>
       </v-row>
 
@@ -60,13 +52,9 @@
             In 2020, the lines crossed. For the first time in decades, more
             Filipino babies were born to moms 30 and up than to moms under 25.
           </p>
-          <figure class="chart">
-            <img
-              src="/images/work/filipino-moms/grouped.jpg"
-              class="img-fluid"
-              alt="Births each year grouped by mothers under 25, 25 to 29, and 30 and older, showing those 30 and older overtaking those under 25 around 2020."
-            />
-          </figure>
+          <div class="chart">
+            <flourish-chart id="31145890" />
+          </div>
         </v-col>
       </v-row>
 
@@ -77,13 +65,9 @@
             Moms 30 and older had 32% of births in 2010. By 2023 they had 38%.
             Over the same period, moms under 25 went from 42% to 34%.
           </p>
-          <figure class="chart">
-            <img
-              src="/images/work/filipino-moms/share.jpg"
-              class="img-fluid"
-              alt="Share of births to mothers 30 and older, under 25, and 25 to 29, from 1950 to 2023. Moms 30+ rise from 32% in 2010 to 38% in 2023."
-            />
-          </figure>
+          <div class="chart">
+            <flourish-chart id="31145948" />
+          </div>
         </v-col>
       </v-row>
 
