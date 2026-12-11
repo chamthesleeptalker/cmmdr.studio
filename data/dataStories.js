@@ -30,6 +30,13 @@ export const dataStories = [
     date: "December 2026",
     page: "/japan-nighttime-lights",
   },
+  {
+    src: "/images/work/ten-minute-city/cover.jpg",
+    title: "What can you actually claim in 10 minutes?",
+    desc: "10-minute accessibility isochrones for walking, cycling, driving and transit show how transport design shapes daily reach in London, Amsterdam and US cities.",
+    date: "December 2026",
+    page: "/ten-minute-city",
+  },
 ];
 
 export default { dataStories };
