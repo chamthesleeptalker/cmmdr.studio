@@ -57,14 +57,9 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-// One uniform gallery: square tiles, with older 3:2 covers letterboxed
-// instead of cropping their titles.
+// One uniform gallery: every thumbnail fills a square tile, so non-square
+// covers are cropped to fit rather than letterboxed.
 :deep(.portfolio-card .v-img) {
   aspect-ratio: 1 / 1;
-  background: #f4f8fa;
-}
-
-:deep(.portfolio-card .v-img__img) {
-  object-fit: contain !important;
 }
 </style>
