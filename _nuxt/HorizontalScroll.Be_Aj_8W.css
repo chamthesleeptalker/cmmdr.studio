@@ -1,0 +1,1 @@
+.horizontal-scroll{overflow-x:auto;overflow-y:hidden;white-space:nowrap;-webkit-overflow-scrolling:touch;cursor:grab;scrollbar-width:thin;-webkit-user-select:none;-moz-user-select:none;user-select:none}.horizontal-scroll:active{cursor:grabbing}@media(max-width:767px){.horizontal-scroll img{height:min(600px,92vw)!important;max-width:none!important;width:auto!important}}
