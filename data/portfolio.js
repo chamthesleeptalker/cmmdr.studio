@@ -64,7 +64,7 @@ export const portfolio = {
         title: "Product Development",
         works: [
             {
-                src:"https://www.irayaenergies.com/wp-content/uploads/2022/02/brochure.png",
+                src:'/images/features/3/elasticdocs.png',
                 title: "ElasticDocs, AI-powered Intuitive Knowledge Container",
                 desc: "ElasticDocs is Iraya's flagship products that optimizes an organization's knowledge investment by making it searchable and usable than ever.",
                 data: "Iraya Energies",

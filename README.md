@@ -38,7 +38,6 @@ All content is plain JS in `data/`, images in `public/images/`.
 | `data/blog.js` | Blog/community posts shown on `/blog` |
 | `data/dataStories.js` | Cards on `/data-stories` (placeholders until published) |
 | `data/datasets.js` | Cards on `/datasets` (placeholders until published) |
-| `data/products.js` | Cards on `/product` (placeholders until published) |
 
 Pages are in `pages/`, shared pieces in `components/`.
 

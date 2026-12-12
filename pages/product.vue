@@ -5,26 +5,21 @@
         <v-col cols="12">
           <h1 class="text-h1 mb-5">Product</h1>
           <p>
-            Products I have designed, built and brought to market. New product
-            write-ups are in progress.
+            Products I have designed, built and brought to market, alongside
+            research tools and digital platforms from my geospatial work.
           </p>
         </v-col>
       </v-row>
 
       <v-row class="mt-5">
         <v-col
-          v-for="(product, index) in products"
-          :key="product.title || `placeholder-${index}`"
+          v-for="product in products"
+          :key="product.title"
           cols="12"
           md="6"
           lg="4"
         >
-          <portfolio-card v-if="!product.comingSoon" :item="product" />
-          <placeholder-card
-            v-else
-            note="Product in progress · 2026"
-            icon="mdi-cube-outline"
-          />
+          <portfolio-card :item="product" />
         </v-col>
       </v-row>
     </v-container>
@@ -32,7 +27,7 @@
 </template>
 
 <script>
-import { products } from "~/data/products";
+import { portfolio } from "~/data/portfolio";
 
 export default {
   setup() {
@@ -48,7 +43,15 @@ export default {
     });
   },
   data() {
-    return { products };
+    return {
+      products: [...portfolio.product.works, ...portfolio.gisDev.works],
+    };
   },
 };
 </script>
+
+<style lang="scss" scoped>
+:deep(.portfolio-card .v-img) {
+  aspect-ratio: 16 / 9;
+}
+</style>
