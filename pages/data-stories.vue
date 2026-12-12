@@ -11,9 +11,9 @@
         </v-col>
       </v-row>
 
-      <v-row class="mt-5 story-grid">
+      <v-row class="mt-5">
         <v-col
-          v-for="(story, index) in dataStories"
+          v-for="(story, index) in stories"
           :key="story.title || `placeholder-${index}`"
           cols="12"
           md="6"
@@ -25,19 +25,6 @@
             note="Data story in progress · 2026"
             icon="mdi-chart-line"
           />
-        </v-col>
-      </v-row>
-
-      <h2 class="text-h2 mt-15 mb-5">Earlier data visualization &amp; storytelling</h2>
-      <v-row>
-        <v-col
-          v-for="work in dataVizWorks"
-          :key="work.title"
-          cols="12"
-          md="6"
-          lg="4"
-        >
-          <portfolio-card :item="work" />
         </v-col>
       </v-row>
     </v-container>
@@ -63,17 +50,21 @@ export default {
   },
   data() {
     return {
-      dataStories,
-      dataVizWorks: portfolio.dataViz.works,
+      stories: [...dataStories, ...portfolio.dataViz.works],
     };
   },
 };
 </script>
 
 <style lang="scss" scoped>
-// New story covers are square; the older Work covers are 3:2 and keep
-// their natural ratio so no chart titles get cropped.
-.story-grid :deep(.portfolio-card .v-img) {
+// One uniform gallery: square tiles, with older 3:2 covers letterboxed
+// instead of cropping their titles.
+:deep(.portfolio-card .v-img) {
   aspect-ratio: 1 / 1;
+  background: #f4f8fa;
+}
+
+:deep(.portfolio-card .v-img__img) {
+  object-fit: contain !important;
 }
 </style>
