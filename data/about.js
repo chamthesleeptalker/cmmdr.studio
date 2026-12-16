@@ -16,6 +16,22 @@ export const aboutCategories = {
 export const aboutWorkItems = {
     dataViz: [
         {
+            title: "Data Visualization Specialist, Customer Education and Technical Enablement",
+            subtitle: "Canva (Flourish)",
+            desc: [
+                `• Served as the map domain expert on the Content and Education team, training and supporting enterprise and publisher customers across pre-sales, onboarding, adoption and retention.`,
+                `• Created in-product and marketing education content, data storytelling resources and chart guides, and upskilled Canva employees across APAC, the EU and the US through a data visualization and storytelling skills accelerator.`,
+                `• Reviewed and expanded Flourish's map template library and built Python pipelines and AI-assisted workflows that scaled map starting points, content audits and usage reporting.`,
+                `• Wrote, tested and evaluated Claude plugin skills for Flourish's MCP connector, and built reusable AI skills and a data visualization design AI tool for the team.`
+            ],
+            type: "January 2024 – November 2026",
+            tools_tech: "Python, Flourish API, Claude plugin skills, Mode, Looker, Netspring, SQL",
+            date: "January 2024 – November 2026",
+            award: "",
+            images: [],
+            links: []
+        },
+        {
             title: "Flowers and Tracks: A visual and cartographic exploration",
             subtitle: "ADB South Asia Department - Visualizing Climate Change & Resilience Challenge",
             desc: [`This data story invokes the readers curiosity regarding historical typhoon data in the west pacific region and how
@@ -155,6 +171,17 @@ possible through a p5.js script.`],
 
     ],
     product:[
+        {
+            title: "Independent Consultant, Renewable Energy Project Application Platform",
+            subtitle: "Philippine government client",
+            desc: [`• Building a renewable energy project application platform for a Philippine government client.`],
+            type: "June 2026 – Present",
+            tools_tech: "",
+            date: "June 2026 – Present",
+            award: "",
+            images: [],
+            links: []
+        },
         {
             title: "US-ASEAN Science, Innovation, and Technology Cooperation Program Fellow",
             subtitle: "Arizona State University",
@@ -430,22 +457,20 @@ explore diverse capabilities and maximize their impact.`],
 }
 
 export const aboutSummary = {
-    "dataViz": `I am a data visualization specialist who excels in utilizing technology within the realms of energy, geospatial data,
-    and visualization, while prioritizing human-centered design. With an unwavering passion for data, design, and
-    technology, my expertise lies in converting these elements into actionable insights, user-centric products,
-    compelling narratives, and captivating visual representations. I firmly believe in harnessing the potential of design
-    thinking to address intricate challenges with solutions that prioritize human needs.`,
-    "product": `A versatile professional skilled in leveraging technology across energy, geospatial data, visualization, and humancentered design. Driven by a deep passion for data, design, and technology, I transform them into actionable
-    insights and user-centric products. I strongly believe in the power of design thinking to solve complex problems
-    with human-centered solutions.
-    My goal is to drive innovation, create meaningful impact, and empower individuals and communities through
-    technology and design.`,
-    "gisDev":`
-    A versatile geospatial engineer skilled in leveraging technology across energy, geospatial data, visualization, and
-human-centered design. I strongly believe in the power of design thinking to solve complex problems with
-human-centered solutions. My goal is to drive innovation, create meaningful impact, and empower individuals and
-communities through technology and design.
-    `
+    "dataViz": `I am a data visualization specialist and information designer working at the intersection of geospatial data,
+    storytelling and human-centered design. I turn complex datasets into clear, engaging visualizations and
+    user-centered tools. Most recently, I was the map domain expert at Canva (Flourish), building map templates,
+    education content and Python and AI-assisted workflows. I am also an independent consultant building a renewable
+    energy project application platform for a Philippine government client, and co-founder of GeoLadiesPH.`,
+    "product": `I am a product manager and creative technologist with experience taking products from early discovery to launch.
+    As a founding team member at Iraya Energies, I moved from software engineering and UX design to product
+    leadership, leading the launch of its first SaaS product, Data Atelier. Today I work as an independent consultant
+    building a renewable energy project application platform for a Philippine government client. I believe design
+    thinking turns complex problems into human-centered solutions.`,
+    "gisDev": `I am a geospatial engineer and GIS developer with over a decade of experience building webGIS platforms for
+    energy, satellite, sugarcane and hydropower projects. My work spans Leaflet, D3.js, Python, GDAL, QGIS and modern
+    geospatial data pipelines. At Canva (Flourish), I was the map domain expert working with map templates and
+    geospatial workflows; I now build a renewable energy project application platform for a Philippine government client.`
 }
 
 export const aboutEducation = [
@@ -453,46 +478,73 @@ export const aboutEducation = [
         degree: "Post Graduate Certificate in Product Management",
         desc: "",
         school: "Northwestern University - Kellogg School of Management",
+        date: "2022 – 2023",
     },
     {
         degree: "Master of Science in Energy Engineering",
-        desc: "Electives on Object-Oriented programming for Spatial Applications",
-        school: "University of the Philippines",
+        desc: "Electives on Object-Oriented Programming for Spatial Applications. Coursework included energy pricing, energy mix modeling, energy futures scenarios and renewable resource assessment.",
+        school: "University of the Philippines Diliman",
+        date: "",
     },
     {
         degree: "Research Exchange Fellow, Energy Materials",
-        desc: "",
+        desc: "MECO-TECO sponsored research on high-capacity supercapacitor applications in an environment, energy and biomedical engineering laboratory",
         school: "National Chiao Tung University, Taiwan",
+        date: "2017 – 2018",
     },
     {
         degree: "Bachelor of Science in Geodetic Engineering",
-        desc: "Program and research focusing on Remote Sensing, Photogrammetry, Geographic Information Science and Cartography",
-        school: "University of the Philippines",
+        desc: "Program and research focusing on Remote Sensing, Photogrammetry, Geographic Information Science and Cartography. BS thesis: batch-processed MODIS satellite products with GDAL and Python.",
+        school: "University of the Philippines Diliman",
+        date: "2014",
     }
+]
+
+export const aboutCertificates = [
+    {
+        title: "Leadership Communication with Impact (online programme)",
+        school: "INSEAD",
+        date: "2021",
+    },
+    {
+        title: "Bringing AI to the Design Thinking Process",
+        school: "IDEO U",
+        date: "2026",
+    },
+    {
+        title: "AI-Powered Strategic Design Accelerator",
+        school: "Maven",
+        date: "2026",
+    },
 ]
 
 export const aboutPublication = [
     {
+        link:"https://doi.org/10.3997/1365-2397.fb2021045",
         title:"Supporting the UN 2050 Net Zero goal by reading the earth better​",
         authors:"N. M. Hernandez, K. G. Maver, and C. Mamador​",
         publication:"First Break, Volume 39, Issue 6, Jun 2021, p. 63 – 67​",
     },
     {
+        link:"https://doi.org/10.3997/1365-2397.fb2020091",
         title:"Accelerating E&P decisions by applying AI to unstructured data ​",
         authors:"K. G. Maver, C. Mamador, F. Baillard",
         publication:"First Break, Volume 38, Issue 12, Dec 2020, p. 67 – 70​",
     },
     {
+        link:"https://doi.org/10.3997/2214-4609.202075021",
         title:"A geological regional case study for pressure, temperature, and salinity for the GOM using machine learning technology on unstructured data",
         authors:"C. Mamador, J. O. Aranda, N. E. Arif, N. M. Hernandez, F. Baillard",
         publication:"Conference proceedings, EAGE/AAPG digital subsurface for Asia Pacific conference, Sep 2020, volume 2020, p.1 – 4​",
     },
     {
+        link:"https://doi.org/10.3997/2214-4609.201803031",
         title:"An automated information retrieval platform for unstructured well data utilizing smart machine learning algorithms within a hybrid cloud container​",
         authors:"N.M. Hernandez, P.J. Lucañas, J.C. Graciosa, C. Mamador, L.C.I. Panganiban, C. Yu, K.G. Maver, M.G. Maver ​",
         publication:"Conference proceedings, First EAGE/PESGB workshop machine learning, Nov 2018, volume 2018, p.1 – 3",
     },
     {
+        link:"https://doi.org/10.5194/isprs-annals-III-8-65-2016",
         title:"Development of a multi-site and multi-device webgis-based tool for tidal current energy development ​",
         authors:"M. Ang, L. Panganiban, C. Mamador, O. De Luna, M. Bausas, J. Cruz​",
         publication:"23rd International Society for Photogrammetry and Remote Sensing Congress, July 2016​",
@@ -501,6 +553,12 @@ export const aboutPublication = [
         title:"Philshore tool: a web-based marine spatial planning tool​",
         authors:"M. Ang, L. Panganiban, C. Mamador, O. De Luna, M. Bausas, J. Cruz ​",
         publication:"36th Asian Conference on Remote Sensing, October 2015​",
+    },
+    {
+        link:"https://publications.waset.org/10001340/philshore-development-of-a-webgis-based-marine-spatial-planning-tool-for-tidal-current-energy-resource-assessment-and-site-suitability-analysis",
+        title:"PhilSHORE: Development of a WebGIS-Based Marine Spatial Planning Tool for Tidal Current Energy Resource Assessment and Site Suitability Analysis",
+        authors:"M. R. C. O. Ang, L. C. I. K. Panganiban, C. B. Mamador, O. D. G. De Luna, M. D. Bausas, J. P. Cruz",
+        publication:"International Journal of Marine and Environmental Sciences, Vol. 9, No. 5, 2015, p. 1136 – 1141 (WASET)",
     },
     {
         title:"Webgis tool for visualizing elevation profiles for Pasil B and C hydroelectric power plan construction project in Kalinga, Ifugao ",
@@ -514,6 +572,117 @@ export const aboutPublication = [
     },
 ]
 
+export const aboutOnline = [
+    {
+        id: "selected-work",
+        label: "Selected Work",
+        items: [
+            {
+                title: "30 Maps in 3 Hours: Designing maps that communicate",
+                publisher: "FOSS4G 2026 · Hiroshima",
+                date: "August 31, 2026",
+                type: "Workshop",
+                desc: "A hands-on workshop of rapid, guided mapping exercises focused on clarity, storytelling and design, inspired by the #30DayMapChallenge.",
+                link: "https://talks.osgeo.org/foss4g-2026-workshop/talk/UA8G9H/",
+            },
+            {
+                title: "Developing an ocean renewable energy platform with FOSS4G",
+                publisher: "FOSS4G 2026 · Hiroshima",
+                date: "September 3, 2026",
+                type: "Talk",
+                desc: "Co-presented with Luis Caezar Ian Panganiban on building an open-source ocean renewable energy platform with FOSS4G tools.",
+                link: "https://talks.osgeo.org/foss4g-2026/talk/3E7SKZ/",
+            },
+            {
+                title: "How to make interactive maps in Flourish",
+                publisher: "Flourish (Canva)",
+                date: "October 26, 2026",
+                type: "Webinar",
+                desc: "Walked through cartography basics, Flourish map templates and live map-building demos with Maria Fernanda Callejon.",
+                link: "https://www.youtube.com/watch?v=ddcbBDkl61U",
+            },
+            {
+                title: "Ausome Maps: Empowering Filipino Families by Mapping the Spectrum of Autism Resources in the Philippines",
+                publisher: "FOSS4G-Asia 2023 · Seoul",
+                date: "November 30, 2023",
+                type: "Talk",
+                desc: "Co-presented with Ian Panganiban on using OpenStreetMap and open-source tools to map special education schools and therapy centers.",
+                link: "https://talks.osgeo.org/foss4g-asia-2023/talk/DD8NLJ/",
+            },
+            {
+                title: "Developing PhilSHORE a Marine Spatial Tool with Python",
+                publisher: "PyCon Philippines 2016 · Cebu",
+                date: "February 27, 2016",
+                type: "Talk",
+                desc: "Co-presented with Ian Panganiban on the Python and webGIS foundations behind the PhilSHORE marine spatial planning tool.",
+                link: "https://pycon-2016.python.ph/",
+            },
+            {
+                title: "Making maps more Ausome at Pista ng Mapa 2022",
+                publisher: "OpenStreetMap Diary",
+                date: "February 2023",
+                type: "Article",
+                desc: "Shared Ausome Maps' public launch at Pista ng Mapa 2022 and the MapRoulette challenge for tagging special education schools.",
+                link: "https://www.openstreetmap.org/user/chamchamcham/diary/400907",
+            },
+        ],
+    },
+    {
+        id: "features",
+        label: "Features",
+        items: [
+            {
+                title: "International Women's Day: Meet Geoladies PH",
+                publisher: "OpenStreetMap Blog",
+                date: "March 7, 2023",
+                type: "Feature",
+                desc: "Spotlighted GeoLadiesPH and Charmyne's leadership of Ausome Maps, a She Leads and She Inspires grant project.",
+                link: "https://blog.openstreetmap.org/2023/03/07/international-womens-day-meet-geoladies-ph/",
+            },
+            {
+                title: "Data Vis Dispatch, November 11: Mayoral election in New York City, deforestation, and chess",
+                publisher: "Datawrapper",
+                date: "November 11, 2025",
+                type: "Feature",
+                desc: "Included her Day 9: Analog map from the #30DayMapChallenge in Datawrapper's weekly roundup of notable visualizations.",
+                link: "https://www.datawrapper.de/blog/data-vis-dispatch-november-11-2025",
+            },
+            {
+                title: "Charmyne Mamador presented about production-scale processing at the 82nd EAGE Annual Conference and Exhibition",
+                publisher: "Iraya Energies",
+                date: "November 15, 2021",
+                type: "Feature",
+                desc: "Covered her presentation on production-scale processing of EAGE EarthDoc data to stimulate new insights in CO2 and new energy management.",
+                link: "https://www.irayaenergies.com/charmyne-mamador-irayas-product-manager-presented-about-production-scale-processing-at-the-82nd-eage-annual-conference-and-exhibition/",
+            },
+            {
+                title: "Save Philippine Seas and UP Diliman College of Science Host 2-Day Workshop on Science Communication",
+                publisher: "UP Diliman College of Science",
+                date: "November 11, 2024",
+                type: "Feature",
+                desc: "Named as an invited speaker on data visualization at the two-day Commservation Workshop for UP Diliman students and researchers.",
+                link: "https://science.upd.edu.ph/save-philippine-seas-and-up-diliman-college-of-science-host-%EF%BF%BC2-day-workshop-on-science-communication/",
+            },
+            {
+                title: "She Leads and She Inspires",
+                publisher: "Humanitarian OpenStreetMap Team",
+                date: "2021 – 2024",
+                type: "Project feature",
+                desc: "HOT's project page on the She Leads and She Inspires program and its grantee projects, including Ausome Maps and a therapy center's appreciation to Cham.",
+                link: "https://www.hotosm.org/en/projects/she-leads-and-she-inspires/",
+            },
+            {
+                title: "December 2022 Newsletter",
+                publisher: "Observable",
+                date: "December 2022",
+                type: "Feature",
+                desc: "Highlighted Flowers and Tracks: A visual and cartographic exploration in Observable's year-end community roundup.",
+                link: "https://observablehq.com/@observablehq/december-2022-newsletter",
+            },
+        ],
+    },
+];
+
 export const aboutSpeaking = [
     {
         title:"Supporting the UN 2050 Net Zero goal by reading the earth better​",
@@ -526,6 +695,6 @@ export const aboutSpeaking = [
 
 
 export default {
-    aboutWorkItems, aboutSummary, aboutEducation, aboutCategories, aboutPublication, aboutSpeaking,
+    aboutWorkItems, aboutSummary, aboutEducation, aboutCertificates, aboutCategories, aboutPublication, aboutOnline, aboutSpeaking,
 }
 

@@ -31,9 +31,6 @@
             </v-menu>
           </li>
           <li class="nav-item">
-            <NuxtLink class="nav-link" to="/work"> Work </NuxtLink>
-          </li>
-          <li class="nav-item">
             <NuxtLink class="nav-link" to="/data-stories"> Data Stories </NuxtLink>
           </li>
           <li class="nav-item">
